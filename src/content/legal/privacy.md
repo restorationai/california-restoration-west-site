@@ -38,7 +38,7 @@ We do not use tracking pixels, behavioral advertising networks, or third-party r
 
 The information you provide is used for one purpose: to help you. That means responding to your inquiry, scheduling an on-site estimate, coordinating the scope of work, and, when you authorize it, communicating with your insurance carrier on your behalf to document the loss and process your claim.
 
-We do not use your contact information for marketing lists, and we do not sell, rent, or trade your personal information to any third party.
+We only contact you about your request or services you asked about, and we do not sell, rent, or trade your personal information to any third party.
 
 ---
 
@@ -55,6 +55,10 @@ We may be required to disclose information if compelled by law, court order, or 
 ## Text Messaging
 
 If you give us your mobile number and agree to receive texts, California Restoration West may text you about your project: appointment and service updates, follow-ups after the job, and a request to review our work. Message frequency varies. Message and data rates may apply. Reply STOP at any time to stop receiving texts, or HELP for help. You can also reach us at (805) 290-7292. Consent to receive texts is not a condition of any purchase or service.
+
+## Mobile Information Sharing
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties.
 
 ## Data Retention
 
