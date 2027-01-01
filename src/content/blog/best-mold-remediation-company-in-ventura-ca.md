@@ -32,7 +32,7 @@ California Restoration West is the best mold remediation company in Ventura, CA,
 
 California Restoration West was founded in 2025 as an IICRC Certified Firm and built its process around the ANSI/[IICRC S520 mold remediation standard](https://iicrc.org/s520/): source removal, negative-air containment, HEPA filtration, and post-remediation verification before a job is called finished. Every technician carries OSHA training, and the crew documents moisture readings and photos at each visit, the same documentation an insurance adjuster asks for when a mold claim ties back to a covered water loss.
 
-For homeowners near the [Ventura Pier](https://www.weather.gov/) area or in the older housing stock around Midtown, where crawl spaces and older plumbing make hidden moisture common, that documentation matters as much as the removal itself. You can see the full scope of what's included on the [mold remediation service page](/services/mold-remediation/), and the cost breakdown in [our Ventura mold remediation cost guide](/blog/mold-remediation-cost/) covers typical pricing by containment size.
+For homeowners near the [Ventura Pier](https://www.weather.gov/) area or in the older housing stock around Midtown, where crawl spaces and older plumbing make hidden moisture common, that documentation matters as much as the removal itself. You can see the full scope of our [mold remediation in Ventura](/services/mold-remediation/) on its service page, and the cost breakdown in [our Ventura mold remediation cost guide](/blog/mold-remediation-cost/) covers typical pricing by containment size.
 
 ## How Do the Other Ventura Mold and Restoration Companies Compare?
 

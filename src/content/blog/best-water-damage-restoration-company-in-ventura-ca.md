@@ -111,7 +111,7 @@ For more on evaluating restoration companies, see our guide: [How To Choose a Re
 
 Understanding the process helps you evaluate whether a company is doing the job correctly. A properly executed water damage restoration job follows these phases.
 
-**Emergency extraction (0-4 hours):** Truck-mounted or portable extractors remove standing water. The faster this happens, the less water migrates into wall cavities, subfloor, and insulation. In Ventura homes with stucco exteriors and wood-frame construction, water travels fast through wall assemblies.
+**Emergency extraction (0-4 hours):** Truck-mounted or portable extractors remove standing water ([emergency water removal in Ventura](/services/emergency-water-removal/)). The faster this happens, the less water migrates into wall cavities, subfloor, and insulation. In Ventura homes with stucco exteriors and wood-frame construction, water travels fast through wall assemblies.
 
 **Moisture mapping (day 1):** Technicians use thermal imaging cameras and pin/pinless moisture meters to map the full extent of water intrusion. This is not optional. Visible water is rarely the full picture.
 

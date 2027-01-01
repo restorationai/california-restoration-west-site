@@ -1,6 +1,6 @@
 {
  "/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-23",
   "published": "2026-08-26"
  },
  "/about/": {
@@ -15,9 +15,17 @@
   "modified": "2026-12-06",
   "published": "2026-08-26"
  },
+ "/blog/apartment-water-damage-cleanup-cost-ventura-ca/": {
+  "modified": "2027-01-01",
+  "published": "2027-01-01"
+ },
  "/blog/best-black-mold-removal-company-in-ventura-county-ca/": {
   "modified": "2026-11-18",
   "published": "2026-11-13"
+ },
+ "/blog/best-commercial-restoration-company-in-ventura-ca/": {
+  "modified": "2026-12-07",
+  "published": "2026-12-07"
  },
  "/blog/best-crawl-space-encapsulation-company-ventura-ca/": {
   "modified": "2026-11-04",
@@ -32,7 +40,7 @@
   "published": "2026-12-02"
  },
  "/blog/best-mold-remediation-company-in-ventura-ca/": {
-  "modified": "2026-11-18",
+  "modified": "2027-01-01",
   "published": "2026-11-15"
  },
  "/blog/best-odor-removal-company-ventura-ca/": {
@@ -44,7 +52,7 @@
   "published": "2026-10-08"
  },
  "/blog/best-water-damage-restoration-company-in-ventura-ca/": {
-  "modified": "2026-11-18",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/blog/black-mold-vs-regular-mold/": {
@@ -66,6 +74,10 @@
  "/blog/case-study-what-a-water-restoration-call-looks-like-when-it-goes-right/": {
   "modified": "2026-10-13",
   "published": "2026-10-13"
+ },
+ "/blog/case-study-why-this-ventura-county-homeowner-called-her-restoration-tech-a-true/": {
+  "modified": "2026-12-24",
+  "published": "2026-12-24"
  },
  "/blog/choosing-a-restoration-company/": {
   "modified": "2026-10-03",
@@ -102,6 +114,10 @@
  "/blog/how-to-test-for-mold/": {
   "modified": "2026-10-03",
   "published": "2026-08-13"
+ },
+ "/blog/kitchen-water-damage-cleanup-cost-ventura-ca/": {
+  "modified": "2026-12-22",
+  "published": "2026-12-22"
  },
  "/blog/mold-inspection-cost-ventura-ca/": {
   "modified": "2026-11-30",
@@ -151,6 +167,10 @@
   "modified": "2026-10-23",
   "published": "2026-08-31"
  },
+ "/blog/water-heater-leak-cleanup-cost-ventura-ca/": {
+  "modified": "2026-12-27",
+  "published": "2026-12-27"
+ },
  "/blog/what-is-water-damage-restoration/": {
   "modified": "2026-10-23",
   "published": "2026-09-20"
@@ -163,6 +183,10 @@
   "modified": "2026-11-02",
   "published": "2026-10-26"
  },
+ "/blog/who-to-call-dishwasher-leak-ventura-ca/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/blog/who-to-call-flood-cleanup-ventura-ca/": {
   "modified": "2026-10-23",
   "published": "2026-10-17"
@@ -171,9 +195,17 @@
   "modified": "2026-10-23",
   "published": "2026-10-22"
  },
+ "/blog/who-to-call-for-emergency-water-removal-in-ventura-ca/": {
+  "modified": "2026-12-09",
+  "published": "2026-12-09"
+ },
  "/blog/who-to-call-for-mold-remediation-in-ventura-ca/": {
   "modified": "2026-10-23",
   "published": "2026-09-29"
+ },
+ "/blog/who-to-call-for-water-damage-restoration-in-ventura-ca/": {
+  "modified": "2026-12-12",
+  "published": "2026-12-12"
  },
  "/blog/who-to-call-mold-crawl-space-ventura-ca/": {
   "modified": "2026-11-06",
@@ -195,9 +227,21 @@
   "modified": "2026-10-23",
   "published": "2026-10-15"
  },
+ "/blog/who-to-call-refrigerator-water-line-leak-ventura-ca/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
  "/blog/who-to-call-smoke-smell-house-ventura-ca/": {
   "modified": "2026-11-22",
   "published": "2026-11-22"
+ },
+ "/blog/who-to-call-washing-machine-flood-ventura-ca/": {
+  "modified": "2026-12-17",
+  "published": "2026-12-17"
+ },
+ "/blog/who-to-call-water-damage-apartment-ventura-ca/": {
+  "modified": "2026-12-30",
+  "published": "2026-12-29"
  },
  "/blog/who-to-call-water-heater-flood-ventura-ca/": {
   "modified": "2026-10-25",
@@ -220,7 +264,7 @@
   "published": "2026-08-26"
  },
  "/emergency/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-23",
   "published": "2026-08-26"
  },
  "/privacy/": {
@@ -264,7 +308,7 @@
   "published": "2026-08-26"
  },
  "/service-areas/camarillo-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/service-areas/carpinteria-ca/": {
@@ -296,7 +340,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/carpinteria-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-20"
  },
  "/service-areas/casa-conejo-ca/": {
@@ -304,7 +348,7 @@
   "published": "2026-10-11"
  },
  "/service-areas/casa-conejo-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-10-11"
  },
  "/service-areas/castaic-ca/": {
@@ -336,7 +380,7 @@
   "published": "2026-09-21"
  },
  "/service-areas/castaic-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-21"
  },
  "/service-areas/channel-islands-beach-ca/": {
@@ -344,7 +388,7 @@
   "published": "2026-10-11"
  },
  "/service-areas/channel-islands-beach-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-10-11"
  },
  "/service-areas/el-rio-ca/": {
@@ -352,7 +396,7 @@
   "published": "2026-10-11"
  },
  "/service-areas/el-rio-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-10-11"
  },
  "/service-areas/fillmore-ca/": {
@@ -384,7 +428,7 @@
   "published": "2026-08-26"
  },
  "/service-areas/fillmore-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/service-areas/hasley-canyon-ca/": {
@@ -416,7 +460,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/hasley-canyon-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-20"
  },
  "/service-areas/lake-sherwood-ca/": {
@@ -448,7 +492,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/lake-sherwood-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-20"
  },
  "/service-areas/meiners-oaks-ca/": {
@@ -456,7 +500,7 @@
   "published": "2026-10-11"
  },
  "/service-areas/meiners-oaks-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-10-11"
  },
  "/service-areas/mira-monte-ca/": {
@@ -488,7 +532,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/mira-monte-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-20"
  },
  "/service-areas/moorpark-ca/": {
@@ -520,7 +564,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/moorpark-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-20"
  },
  "/service-areas/oak-park-ca/": {
@@ -552,7 +596,7 @@
   "published": "2026-09-21"
  },
  "/service-areas/oak-park-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-21"
  },
  "/service-areas/oak-view-ca/": {
@@ -584,7 +628,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/oak-view-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-20"
  },
  "/service-areas/ojai-ca/": {
@@ -616,7 +660,7 @@
   "published": "2026-08-26"
  },
  "/service-areas/ojai-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/service-areas/oxnard-ca/": {
@@ -648,7 +692,7 @@
   "published": "2026-08-26"
  },
  "/service-areas/oxnard-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/service-areas/piru-ca/": {
@@ -680,7 +724,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/piru-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-20"
  },
  "/service-areas/port-hueneme-ca/": {
@@ -712,7 +756,7 @@
   "published": "2026-08-26"
  },
  "/service-areas/port-hueneme-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/service-areas/san-buenaventura-ventura-ca/": {
@@ -744,7 +788,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/san-buenaventura-ventura-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-20"
  },
  "/service-areas/santa-paula-ca/": {
@@ -776,7 +820,7 @@
   "published": "2026-08-26"
  },
  "/service-areas/santa-paula-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/service-areas/santa-rosa-valley-ca/": {
@@ -808,7 +852,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/santa-rosa-valley-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-20"
  },
  "/service-areas/saticoy-ca/": {
@@ -816,7 +860,7 @@
   "published": "2026-10-11"
  },
  "/service-areas/saticoy-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-10-11"
  },
  "/service-areas/simi-valley-ca/": {
@@ -824,31 +868,31 @@
   "published": "2026-08-26"
  },
  "/service-areas/simi-valley-ca/contents-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/service-areas/simi-valley-ca/crawl-space-encapsulation/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/service-areas/simi-valley-ca/emergency-water-removal/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-30"
  },
  "/service-areas/simi-valley-ca/mold-remediation/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/service-areas/simi-valley-ca/odor-removal/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-23"
  },
  "/service-areas/simi-valley-ca/storm-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/service-areas/simi-valley-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/service-areas/somis-ca/": {
@@ -880,7 +924,7 @@
   "published": "2026-09-20"
  },
  "/service-areas/somis-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-09-20"
  },
  "/service-areas/thousand-oaks-ca/": {
@@ -912,7 +956,7 @@
   "published": "2026-08-26"
  },
  "/service-areas/thousand-oaks-ca/water-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/service-areas/ventura-ca/": {
@@ -924,7 +968,7 @@
   "published": "2026-08-26"
  },
  "/services/basement-flooding-cleanup/": {
-  "modified": "2026-12-07",
+  "modified": "2027-01-01",
   "published": "2026-09-30"
  },
  "/services/burst-pipe-repair/": {
@@ -948,7 +992,7 @@
   "published": "2026-08-26"
  },
  "/services/emergency-water-removal/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-14",
   "published": "2026-09-30"
  },
  "/services/fire-damage-restoration/": {
@@ -956,7 +1000,7 @@
   "published": "2026-09-30"
  },
  "/services/flood-damage-restoration/": {
-  "modified": "2026-12-07",
+  "modified": "2026-12-14",
   "published": "2026-09-30"
  },
  "/services/general-contracting/": {
@@ -968,7 +1012,7 @@
   "published": "2026-09-30"
  },
  "/services/large-loss-response/": {
-  "modified": "2026-12-07",
+  "modified": "2026-12-14",
   "published": "2026-09-30"
  },
  "/services/mold-inspection-testing/": {
@@ -976,7 +1020,7 @@
   "published": "2026-09-30"
  },
  "/services/mold-remediation/": {
-  "modified": "2026-12-06",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/services/odor-removal/": {
@@ -996,11 +1040,11 @@
   "published": "2026-09-30"
  },
  "/services/storm-damage-restoration/": {
-  "modified": "2026-12-07",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/services/water-damage-restoration/": {
-  "modified": "2026-12-07",
+  "modified": "2027-01-01",
   "published": "2026-08-26"
  },
  "/services/water-heater-flood-cleanup/": {

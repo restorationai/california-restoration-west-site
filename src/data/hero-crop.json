@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "0708035027be32a15b59071170d33deff7baf43ab4a3f256fb29f82a1d9419e7",
+  "subject": "Three branded California Restoration West vans",
+  "box": [
+    0.1772,
+    0.44,
+    0.9602,
+    0.74
+  ],
+  "fits": true,
+  "whole": true,
+  "aspect": 1.35,
+  "rect": [
+    339,
+    0,
+    1376,
+    768
+  ],
+  "keep_top": 0.8
+}
